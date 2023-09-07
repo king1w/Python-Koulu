@@ -1,17 +1,17 @@
 import sys
 def summa():
-    while True:
-        try:
-            summa = 0
-            global luku
-            for i in range(5):
+    summa = 0
+    for i in range(5):
+        while True:
+            try:
                 luku = int(input("Syötä luku: "))
                 if luku > 0:
                     summa += luku
-            print("Positiivisten lukujen summa on: ",summa)
-            break
-        except:
-            ValueError("Syötä kokonaisluku")
+                    break
+            except ValueError:
+                print("Syötä kokonaisluku")
+    print("Positiivisten lukujen summa on: ",summa)
+
 
 
 def sulku_kysy():
