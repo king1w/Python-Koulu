@@ -2,19 +2,16 @@ import sys
 def summa():
     while True:
         try:
-            luku1 = int(input("Syötä luku: "))
-            luku2 = int(input("Syötä luku: "))
-            luku3 = int(input("Syötä luku: "))
-            luku4 = int(input("Syötä luku: "))
-            luku5 = int(input("Syötä luku: "))
-        
-
+            summa = 0
+            global luku
+            for i in range(5):
+                luku = int(input("Syötä luku: "))
+                if luku > 0:
+                    summa += luku
+            print("Positiivisten lukujen summa on: ",summa)
+            break
         except:
             ValueError("Syötä kokonaisluku")
-
-        ''
-
-
 
 
 def sulku_kysy():
@@ -27,3 +24,7 @@ def sulku_kysy():
             break
         else:
             print("En ymmärrä vastaustasi")
+
+while True:
+    summa()
+    sulku_kysy()
