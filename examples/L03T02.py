@@ -23,13 +23,14 @@ def suurin_luku():
 
 def sulkeminen():
     while True:
+        global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")
         if Poistu == "Kyllä" or Poistu == "kyllä":
             sys.exit()
         elif Poistu == "en" or Poistu == "En":
-            suurin_luku()
+            return Poistu 
         else:
             print("En ymmärrä vastaustasi")
-
-suurin_luku()
-sulkeminen()
+while True:
+    suurin_luku()
+    sulkeminen()
