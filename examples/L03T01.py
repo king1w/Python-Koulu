@@ -23,12 +23,16 @@ def tyyppi():
                 break
         except ValueError:
             print("Virhe: Syötteen tulee olla kokonaisluku.")
+
+def sulkeminen():
+    while True:
+        Poistu = input("Haluatko poistua? Kyllä/En ")
+        if Poistu == "Kyllä" or Poistu == "kyllä":
+            sys.exit()
+        elif Poistu == "en" or Poistu == "En":
+            tyyppi()
+        else:
+            print("En ymmärrä vastaustasi")
+
 tyyppi()
-while True:
-    Poistu = input("Haluatko poistua? Kyllä/En ")
-    if Poistu == "Kyllä" or Poistu == "kyllä":
-        sys.exit()
-    elif Poistu == "en" or Poistu == "En":
-        tyyppi()
-    else:
-        print("En ymmärrä vastaustasi")
+sulkeminen()
