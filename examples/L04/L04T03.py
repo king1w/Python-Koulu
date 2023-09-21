@@ -11,8 +11,9 @@ def neliojuuri():
                 määrä += 1
             break
         except ValueError:
-            print("Virheellinen syöte! Syötä luku.")
+            print("Virheellinen syöte! Syötä kokonaisluku.")
         print("luvun ",luku, "neliö on: ")
+        return luku
 
 
 def sulku_kysy():
