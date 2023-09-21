@@ -13,7 +13,6 @@ def neliojuuri():
         except ValueError:
             print("Virheellinen syöte! Syötä kokonaisluku.")
         print("luvun ",luku, "neliö on: ")
-        return luku
 
 
 def sulku_kysy():
