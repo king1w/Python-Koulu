@@ -1,1 +1,0 @@
-print("Jere Koskimäki ja my second Python program rules!")
