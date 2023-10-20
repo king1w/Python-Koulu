@@ -19,7 +19,7 @@ def pisteet():
             print("Virheellinen syöte. Syötä pisteet kokonaislukuna")
     tyylipisteet = laske_tyylipisteet(pisteet)
     if isinstance(tyylipisteet, int):
-        print("Tyylipisteiden summa (ilman pienintä ja suurinta pistettä): ",tyylipisteet)
+        print("Tyylipisteiden summa: ",tyylipisteet)
     else:
         print(tyylipisteet)
 
