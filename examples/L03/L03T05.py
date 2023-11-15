@@ -3,12 +3,14 @@ def summa():
     summa = 0
 
     for i in range(5):
-        try:
-            luku = int(input("Syötä luku: "))
-            if luku > 0:
-                summa += luku
-        except ValueError:
-            print("Virheellinen syöte! Syötä luku.")
+        while True:
+            try:
+                luku = int(input("Syötä luku: "))
+                if luku > 0:
+                    summa += luku
+                    break
+            except ValueError:
+                print("Virheellinen syöte! Syötä luku.")
     print("Positiivisten lukujen summa on:", summa)
 
 
