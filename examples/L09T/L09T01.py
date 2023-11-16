@@ -17,6 +17,6 @@ def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
         else:
             print("En ymmärrä vastaustasi")
 
-while True:
+while True: #random
     lista_poikkeus()
     sulku_kysy()
