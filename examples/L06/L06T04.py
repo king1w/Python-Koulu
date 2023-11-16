@@ -1,18 +1,18 @@
 import sys
 
-def laske_tyylipisteet(pisteet):
+def laske_tyylipisteet(pisteet):    #ohjelma joka laskee pisteet ja poistaa pienimmän ja suurimman
     if len(pisteet) < 5:
         return "Liian vähän pisteitä annettu."
-    pisteet.sort()  # Järjestä pisteet nousevaan järjestykseen
-    pisteet = pisteet[1:-1]  # Poista pienin ja suurin piste
-    tyylipisteet = sum(pisteet)  # Laske tyylipisteiden summa
+    pisteet.sort()  # Järjestää pisteet nousevaan järjestykseen
+    pisteet = pisteet[1:-1]  # Poistaa pienimmän ja suurimman pisteet
+    tyylipisteet = sum(pisteet)  # Laskee tyylipisteiden summa
     return tyylipisteet
 
 # Pyydä tuomareiden pisteet
 def pisteet():
     pisteet = []
     for i in range(5):
-        try:
+        try:    #tarkistetaan käyttäjän syöte
             piste = int(input(f"Anna tuomarin {i + 1} pisteet: "))
             pisteet.append(piste)
         except ValueError:
@@ -23,7 +23,7 @@ def pisteet():
     else:
         print(tyylipisteet)
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         Poistu = input("Haluatko poistua? Kyllä/En: ")
         if Poistu.lower() == "kyllä":

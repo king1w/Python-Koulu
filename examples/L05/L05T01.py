@@ -4,7 +4,7 @@ def show_info():
     print("I’m Utils.Info")
 
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")

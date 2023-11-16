@@ -9,9 +9,8 @@ brands = ['Audi', 'BMW', 'Ford', 'Opel', 'Skoda', 'Volvo', 'VW']
 
 cars = []
 
-for i in range(5):
+for i in range(5):  #Tehdään 5 autoa jossa brand ja price on randomilla valittu
     brand = random.choice(brands)
-    model = ""  
     price = random.randint(1000, 10000)
     
     car = Car(brand, price)

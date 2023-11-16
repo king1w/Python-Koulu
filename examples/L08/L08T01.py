@@ -2,7 +2,7 @@ import sys
 
 rekisteri = []
 
-def rekkarit():
+def rekkarit(): #ohjelma jossa tehdään lista rekisterinumeroista
     while True:
         rekkari = input("Syötä rekisterinumero (tyhjä syöte lopettaa): ")
         if rekkari == "":
@@ -14,7 +14,7 @@ def rekkarit():
     else:
         print("Et antanut yhtään rekisterinumeroa.")
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         Poistu = input("Haluatko poistua? Kyllä/En: ")
         if Poistu.lower() == "kyllä":

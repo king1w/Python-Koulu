@@ -1,16 +1,16 @@
 import sys
 
-def nimi_sekoilu():
+def nimi_sekoilu(): #kysytyään etunimi ja sukunimi 
     etunimi = str(input("Anna etunimi: "))
     sukunimi = str(input("Anna Sukunimi: "))
     for a in etunimi:
-        muunnos = etunimi[0]
-        print(muunnos,end='')
-    print(" ",sukunimi[::-1], end=' ')
+        muunnos = etunimi[0]  #tehdään muuttuja jossa on etunimen ensimmäinen kirjain
+        print(muunnos,end='') #tulostetaan etunimen eka kirjain ilman rivinvaihtoa
+    print(" ",sukunimi[::-1], end=' ')  #Tulostetaan sukunimi takaperin
 
 
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")

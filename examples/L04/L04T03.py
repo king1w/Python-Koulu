@@ -3,7 +3,7 @@ import math
 
 def neliojuuri():
     while True:
-        try:
+        try:    #kysytään käyttäjältä luku ja tarkistetaan syöte
             luku = int(input("Syötä luku 1-10: "))
             määrä = 1
             while määrä <= luku:
@@ -15,7 +15,7 @@ def neliojuuri():
         print("luvun ",luku, "neliö on: ")
 
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")

@@ -8,7 +8,7 @@ def fahToCel(fahrenheit):
     celsius = (fahrenheit - 32) / 1.8
     return round(celsius, 1)
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         Poistu = input("Haluatko poistua? Kyllä/En: ")
         if Poistu.lower() == "kyllä":
@@ -18,7 +18,7 @@ def sulku_kysy():
         else:
             print("En ymmärrä vastaustasi")
 while True:
-    try:
+    try:    #Tarkistetaan käyttäjän syöte
         celsius_arvo = float(input("Syötä Celsius-asteet: "))
         fahrenheit_arvo = float(input("Syötä Fahrenheit-asteet: "))
         muunnettu_fahrenheit = celToFah(celsius_arvo)

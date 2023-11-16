@@ -1,5 +1,5 @@
 import sys
-def arvosana_check(pisteet):
+def arvosana_check(pisteet): #ohjelma jossa annetaan pistemäärälle arvosana
     if pisteet < 2:
         global arvosana
         arvosana = "0"
@@ -14,7 +14,7 @@ def arvosana_check(pisteet):
     elif pisteet > 9:
         arvosana = "5"
 
-def sulku_kysy():
+def sulku_kysy(): #ohjelma jossa kysytään että haluaako käyttäjä sulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")

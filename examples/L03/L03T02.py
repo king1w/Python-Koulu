@@ -1,6 +1,6 @@
 import sys
 def suurin_luku():
-    while True:
+    while True:  #looppi jossa tarkistetaan käyttäjän syöte ja tulostetaan suurin luku
         try:
             luku1 = int(input("syötä kokonaisluku: "))
             luku2 = int(input("syötä toinen kokonaisluku: "))
@@ -21,7 +21,7 @@ def suurin_luku():
             print("VIRHE!!")
             print("Vain kokonaisluvut on sallittu")
 
-def sulkeminen():
+def sulkeminen(): #kysytään lopussa halutaanko sulkea ohjelma
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")

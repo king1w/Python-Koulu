@@ -1,6 +1,6 @@
 import sys
 while True:
-    try:
+    try: #tarkistetaan käyttäjän input
         luku = int(input("Anna kokonaisluku: "))
         luku2 = int(input("Anna toinen kokonaisluku: "))
         if luku == 0 or luku2 == 0:
@@ -20,7 +20,7 @@ while True:
             print("Erotus:", erotus)
             print("Tulo:", tulo)
             print("Osamäärä:", osamäärä)
-        while True:
+        while True:  #looppi jossa kysytään halutaanko sulkea ohjelma
             Poistu = input("Haluatko poistua? Kyllä/En  ")
             if Poistu == "Kyllä" or Poistu == "kyllä":
                 sys.exit()

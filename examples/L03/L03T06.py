@@ -1,9 +1,9 @@
 import sys
 
 def karkausvuosi():
-    try:
+    try:    #tarkistetaan käyttäjän syöte
         vuosi = int(input("Syötä vuosi: "))
-        if (vuosi % 4 == 0 and vuosi % 100 != 0) or (vuosi % 400 == 0):
+        if (vuosi % 4 == 0 and vuosi % 100 != 0) or (vuosi % 400 == 0): #laskukaava jossa tarkastetaan onko vuosi karkausvuosi
             print(vuosi, "on karkausvuosi.")
         else:
             print(vuosi, "ei ole karkausvuosi.")
@@ -11,7 +11,7 @@ def karkausvuosi():
         print("Virheellinen syöte! Syötä kokonaisluku.")
         
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")

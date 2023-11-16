@@ -3,7 +3,7 @@ import sys
 def sade_laskuri():
     viikkosade = 0
     for i in range(7):
-        while True:
+        while True: #loopin avulla tarkistetaan käyttäjän syöte jolloin virheelliset syötteet ei mene for silmukan laskukertoihin
             try:
                 sademaara = int(input("Syötä päivän sademäärä kokonaislukuna: "))
                 if sademaara > 0:
@@ -15,7 +15,7 @@ def sade_laskuri():
 
 
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")

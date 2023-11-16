@@ -1,6 +1,6 @@
 import sys
 while True:
-    try:
+    try: # tarkistetaan käyttäjän syöte
         while True:
             balance = 2000
             print("Bank account balance: ", balance,"€")
@@ -12,11 +12,11 @@ while True:
                 summa = balance + add
                 print("Bank account balance:", summa, "€")
             else:
-                true_cents = cents/100
+                true_cents = cents/100 # jaetaan sentit sadalla jos niitä on enemmän kuin 100
                 summa = balance + add + true_cents
                 print("Bank account balance: ",summa, "€")
                 break
-        while True:
+        while True:  #kysytään haluaako käytäjä sulkea ohjelman
             Poistu = input("Haluatko poistua? Kyllä/Ei  ")
             if Poistu == "Kyllä" or Poistu == "kyllä":
                 sys.exit()

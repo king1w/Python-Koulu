@@ -1,5 +1,5 @@
 import sys
-def tyyppi(luokka):
+def tyyppi(luokka):  #annetaan muuttujalle arvo riippuen mikä on ikä
     if luku < 0:
         print("Negatiiviset luvut ei ole sallittu")
     elif luku < 13:
@@ -15,7 +15,7 @@ def tyyppi(luokka):
         luokka = "senior"
         return luokka
 
-def sulku_kysy():
+def sulku_kysy(): #tehään ohjelma joka kysyy lopussa suljetaanko ohjelma
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")
@@ -27,7 +27,7 @@ def sulku_kysy():
             print("En ymmärrä vastaustasi")
 
 while True:
-    try:
+    try:    #tarkistetaan käyttäjän syöte
         luku = int(input("Kerro ikäsi: "))
         luokka2 = tyyppi(luku)
         print(luokka2)

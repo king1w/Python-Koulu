@@ -1,11 +1,11 @@
 import sys
 
-def average(x, y, b):
+def average(x, y, b):   #lasketaan keskiarvo
     yhteenlasku = x + y + b
     keskiarvo = round(yhteenlasku / 3, 1)
     return keskiarvo
 
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")
@@ -18,7 +18,7 @@ def sulku_kysy():
 
 while True:
     while True:
-        try:
+        try:    #Tarkistetaan käyttäjän syöte
             x = int(input("Anna kokonaisluku: "))
             y = int(input("Anna toinen kokonaisluku: "))
             b = int(input("Anna kolmas kokonaisluku: "))

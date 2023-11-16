@@ -1,7 +1,7 @@
 import sys
 
 def luku(luku1):
-    global tulos
+    global tulos  #muutetaan tulos muuttuja globaaliksi
     if luku1 == 10 or luku1 == 20:
         tulos = "Luku on 10 tai 20"
     elif luku1 == 100 or luku1 == 200:
@@ -9,7 +9,7 @@ def luku(luku1):
     else:
         tulos = luku1
 
-def sulku_kysy():
+def sulku_kysy():  #kysytään haluaako käyttäjä ulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")

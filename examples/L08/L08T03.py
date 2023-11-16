@@ -17,12 +17,12 @@ def custom_sort_rekisterinumero(car):
     return car.rekisterinumero
 
 def autot_lista():
-    rekisteri = []
-    for i in range(3):
+    rekisteri = []  #tehdään autorekisteri lista
+    for i in range(3):  #kysytään kolmen auton merrki ja rekisteri numero
         rekisterinumero = input("Syötä rekisterinumero: ")
         merkki = input("Syötä merkki: ")
-        auto = Car(merkki, rekisterinumero)
-        rekisteri.append(auto)
+        auto = Car(merkki, rekisterinumero)     #tehdään annetuista tiedoista olio
+        rekisteri.append(auto)  #Lisätään olio listaan
 
     rekisteri_sorted_by_merkki = sorted(rekisteri, key=custom_sort_merkki)
     print("Autojen tiedot aakkosjärjestyksessä automerkin mukaan:")
@@ -34,7 +34,7 @@ def autot_lista():
     for auto in rekisteri_sorted_by_rekisterinumero:
         print(auto)
         
-def sulku_kysy():
+def sulku_kysy():   #kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         Poistu = input("Haluatko poistua? Kyllä/En: ")
         if Poistu.lower() == "kyllä":

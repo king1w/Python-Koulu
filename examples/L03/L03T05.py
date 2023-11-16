@@ -1,9 +1,8 @@
 import sys
-def summa():
+def summa(): 
     summa = 0
-
     for i in range(5):
-        while True:
+        while True:  #Lasketaan 5 käytäjän syöttämää lukua yhteen ja tarkistetaan loopin avulla syöte
             try:
                 luku = int(input("Syötä luku: "))
                 if luku > 0:
@@ -14,7 +13,7 @@ def summa():
     print("Positiivisten lukujen summa on:", summa)
 
 
-def sulku_kysy():
+def sulku_kysy():   #Kysytään haluaako käyttäjä sulkea ohjelman
     while True:
         global Poistu
         Poistu = input("Haluatko poistua? Kyllä/En ")
